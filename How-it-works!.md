@@ -6,3 +6,9 @@
    <li>/trigger defense_perms</li>
   <li>Click [Enable] to turn a feature on!</li>
 </ol>
+
+<h2>Title, Greeting, & Farewell:</h2>
+<ul>
+<li>Hold a renamed item in your hand and select "add" in the /trigger defense_perms</li>
+<li>Leave the defense and come back and it will enable!</li>
+</ul>
