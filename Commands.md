@@ -1,7 +1,7 @@
 <h2>What the commands?</h2>
 <ul>
 <p>To Enable the commands do the following:</p>
-<li><b>/team join defense_admin - Player has Defense Admin Commands</li>
+<li><b>/team join defense_admin</b> - Player has Defense Admin Commands</li>
 
 <li><b>/trigger create_defense</b> - Creates a 30 block distance protection</li>
 
